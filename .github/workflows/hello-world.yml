@@ -1,0 +1,11 @@
+name: hello-world
+on: [push]
+description: Say hello to the user who made a new push!
+jobs:
+  hello-world-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check out the repository
+        uses: actions/checkout@v4
+      - name: show the hello message
+        run: echo "$(cat hello_world.txt)"
